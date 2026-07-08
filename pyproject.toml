@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enterprise-multi-agent-ai-knowledge-platform"
+version = "0.1.0"
+description = "Enterprise scaffold for a multi-agent AI knowledge platform"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+  { name = "Enterprise Multi-Agent AI Knowledge Platform Contributors" }
+]
+
+[tool.black]
+line-length = 88
+target-version = ["py312"]
+
+[tool.isort]
+profile = "black"
+line_length = 88
