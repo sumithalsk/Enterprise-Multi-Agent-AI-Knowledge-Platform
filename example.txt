@@ -1,0 +1,1 @@
+The fictional Acme support team responds to standard requests within two business days. Critical outages are escalated immediately to the duty engineer. Staff must avoid placing customer secrets in support tickets. The knowledge base is reviewed every quarter.
